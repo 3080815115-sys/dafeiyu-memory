@@ -1,0 +1,10 @@
+# dafeiyu-memory 用户安装套件 — 组合包补丁层
+# name 必须逐字等于 package.json 的 name，否则客户端半会被静默丢弃
+#（/plugins/<包名>/client.js 404，侧栏不出现入口，且没有报错）。
+# 后台整理插件行默认 disabled: true。
+- insert:
+    - id: dafeiyu-memory
+      name: dafeiyu-memory
+    - id: dafeiyu-memory-dream
+      name: dafeiyu-memory/dream
+      disabled: true
