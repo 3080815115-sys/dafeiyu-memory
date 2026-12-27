@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>大肥鱼 · 记忆全貌（记忆星海用户套件 0.5.8）</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <style>
+    html, body { height: 100%; width: 100%; margin: 0; background: #020510; overflow: hidden; }
+    #root { height: 100%; width: 100%; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module">
+    import { injectStyles } from './src/styles.js'
+    import { mountWorkbench } from './src/workbench.js'
+    injectStyles()
+    window.__DFY_KANBAN__ = mountWorkbench(document.getElementById('root'), { ctx: null })
+  </script>
+</body>
+</html>

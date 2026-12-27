@@ -1,0 +1,57 @@
+{
+  "name": "dafeiyu-memory",
+  "version": "0.5.8",
+  "description": "大肥鱼「记忆全貌」用户安装套件：侧栏一个「记忆全貌」入口，画面为腰间水平颗粒银河星盘与 2K 全程闭眼背景；铺满银河的小星点是空囊，用户自己新增的记忆事件会占掉空囊。含记忆后端。不带任何预填记忆。",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client/client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "assets/bg/dafeiyu-bg-loop.mp4",
+    "assets/bg/dafeiyu-bg-poster.jpg"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./dream": "./lib/dream-plugin.js",
+    "./client": "./client/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "dafeiyu",
+    "kanban"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/smoke.mjs",
+    "smoke": "node tests/smoke.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.1",
+    "@deepseek-ai/dsh-agent": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-tools": ">=0.1.0-rc.6",
+    "@deepseek-ai/dsh-system-prompt": ">=0.1.0-rc.6",
+    "@deepseek-ai/schemastery": ">=3.18.1"
+  }
+}
